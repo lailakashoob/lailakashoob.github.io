@@ -592,7 +592,7 @@ $('#vids').innerHTML=VIDEOS.map(v=>{const p=IG[v.i];return `<div class="vid rv">
   <img class="bgb" src="${p.d}" alt=""><img src="${p.d}" alt="${esc(v.title)}">
   <button class="play" data-u="${esc(p.u)}" aria-label="Play ${esc(v.title)}"><span>▶</span><div class="vcap">${esc(v.title)}<small>${esc(v.sub)}</small></div></button>
  </div></div>`}).join('');
-$$('.play').forEach(b=>b.onclick=()=>{const u=b.dataset.u.replace(/\/$/,'')+'/embed/';const f=document.createElement('iframe');f.src=u;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Instagram reel';b.parentElement.appendChild(f);b.remove()});
+$$('.play').forEach(b=>b.onclick=()=>{const id=b.dataset.u.split('/').filter(Boolean).pop();const u='https://www.instagram.com/p/'+id+'/embed/';const f=document.createElement('iframe');f.src=u;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Instagram reel';b.parentElement.appendChild(f);b.remove()});
 
 /* gallery + lightbox */
 $('#gal').innerHTML=IG.map((p,i)=>`<button class="gi" data-i="${i}"><img src="${p.d}" alt="${esc(p.t)}" loading="lazy"><span class="ov">${esc(p.t)}</span></button>`).join('');
