@@ -300,6 +300,9 @@ body.cpm #home{display:none}body.cpm #cp{display:block}
 .w .k{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pk)}
 .w h3{font-size:1.3rem;margin:6px 0}
 .w p{color:var(--mut);font-size:.93rem}
+.w .ol{display:inline-block;margin-top:12px;font-weight:600;color:var(--vi);font-size:.9rem}
+.wk{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))!important}
+.w .th{aspect-ratio:16/7!important}
 .rs{display:grid;gap:12px}
 .r{display:flex;align-items:center;gap:16px;padding:18px 22px}
 .r:hover{transform:translateX(6px);border-color:var(--vi)}
@@ -531,19 +534,19 @@ const COURSES = [
   { id:"psys6122", folder:"https://moeom-my.sharepoint.com/:f:/g/personal/laila3741_moe_om/IgBvrmpJXQRuQ4VAgFgHmmqUAWKUa-pfiUcRsuFdYbJEdaQ?e=iGJkyN", code:"PSYS6122", title:"Educational Research Methods", semester:"First Semester", status:85, em:"🔬", grad:"linear-gradient(135deg,#7c3aed,#a855f7)",
     summary:"Designing rigorous educational research, from question to findings.",
     about:"This course builds the foundations of educational research: framing research problems and questions, reviewing literature, choosing quantitative, qualitative and mixed-methods designs, sampling, building valid and reliable instruments, and analyzing and reporting data ethically.",
-    works:[], resources:[], reflection:"" },
+    works:[{"icon": "📝", "type": "Exercises · Topic 1", "title": "Topic 1 exercises (1–3)", "text": "Three sub-exercises applying the foundations of educational research."}, {"icon": "📝", "type": "Exercises · Topic 2", "title": "Topic 2 exercises (1–6)", "text": "Six sub-exercises on research problems, questions and design."}, {"icon": "📊", "type": "Exercises · Topic 3", "title": "Topic 3 exercises (1–3)", "text": "Applied exercises on research methods and data."}], resources:[{"icon": "📽️", "title": "Topic 1 lectures", "by": "PowerPoint · instructor slides"}, {"icon": "📽️", "title": "Topic 2 lectures", "by": "PowerPoint · instructor slides"}, {"icon": "📽️", "title": "Topic 3 lectures", "by": "PowerPoint · instructor slides"}], reflection:"" },
   { id:"tech6111", folder:"https://moeom-my.sharepoint.com/:f:/g/personal/laila3741_moe_om/IgA38b21DzA2SKs3X8lqYGDrASlDMwKs_mFwZHEYj_vZa44?e=jHzDYW", code:"TECH6111", title:"Developing, Promoting, and Managing E-learning Systems", semester:"First Semester", status:85, em:"🖥️", grad:"linear-gradient(135deg,#06b6d4,#3b82f6)",
     summary:"Building, launching and running e-learning systems that people actually use.",
     about:"This course covers the full life of an e-learning system: analyzing needs, selecting and developing learning management systems and platforms, planning how to promote them to learners and institutions, and managing their operation, users, content and continuous improvement.",
-    works:[], resources:[], reflection:"" },
+    works:[{"icon": "📊", "type": "Project", "title": "E-Learning Dashboard", "text": "My e-learning dashboard project (PDF)."}, {"icon": "🎬", "type": "Video", "title": "Skillprint video", "text": "A video I produced for the course, also featured on my Instagram."}, {"icon": "🧭", "type": "Document", "title": "Academic path (مسار أكاديمي)", "text": "An academic pathway design document (PDF & Word)."}, {"icon": "💭", "type": "Reflection", "title": "Reflection on the Dashboard project", "text": "My reflections on designing the e-learning dashboard."}], resources:[{"icon": "📄", "title": "Course outline · Fall 2026", "by": "Word document"}, {"icon": "📽️", "title": "First lecture: E-learning systems class intro", "by": "PowerPoint"}, {"icon": "📽️", "title": "Systems model of e-learning", "by": "PowerPoint"}, {"icon": "📽️", "title": "Components your project work needs", "by": "PowerPoint"}], reflection:"" },
   { id:"tech6103", folder:"https://moeom-my.sharepoint.com/:f:/g/personal/laila3741_moe_om/IgDkK1dpv5lKQImXnyn4RQIMARkRBlV77EoY1xeTQKU1Bds?e=JDochO", code:"TECH6103", title:"Advanced Models in Instructional Design and their Applications", semester:"First Semester", status:85, em:"🧩", grad:"linear-gradient(135deg,#ec4899,#f97316)",
     summary:"Going beyond ADDIE: advanced instructional design models in practice.",
     about:"This course explores advanced instructional design models and theories, compares their assumptions and phases, and applies them to designing real learning experiences, from analysis and objectives to strategies, media and evaluation.",
-    works:[], resources:[], reflection:"" },
+    works:[{"icon": "🎯", "type": "Presentation", "title": "Gagné's Nine Events of Instruction", "text": "Presentations applying Gagné's nine events to lesson design."}, {"icon": "🧩", "type": "Activity", "title": "Scenario 1 activity", "text": "A scenario-based instructional design activity (PDF & Word)."}, {"icon": "🎨", "type": "Presentation", "title": "Instructional design presentation (عرض تصميم)", "text": "My design presentation for the course."}], resources:[], reflection:"" },
   { id:"tech6102", folder:"https://moeom-my.sharepoint.com/:f:/g/personal/laila3741_moe_om/IgACBV8PND-rTYIN9jf6GnmeAUFL-b8YJ5AzazrN-lNq0BQ?e=TYaK0q", code:"TECH6102", title:"Evaluation and Quality Assurance of Alternative Learning", semester:"First Semester", status:85, em:"✅", grad:"linear-gradient(135deg,#10b981,#06b6d4)",
     summary:"Measuring and assuring quality in e-learning, blended and distance learning.",
     about:"This course focuses on evaluating alternative learning modes such as e-learning, blended and distance learning: evaluation models, quality standards and frameworks, accreditation criteria, and building tools to judge and improve the quality of learning programs.",
-    works:[], resources:[], reflection:"" }
+    works:[{"icon": "🔍", "type": "Group project", "title": "Dyslexia report (Group 3)", "text": "A group evaluation report on supporting learners with dyslexia."}, {"icon": "🎬", "type": "Video", "title": "Quality assurance in e-learning", "text": "A video on quality assurance in e-learning environments."}, {"icon": "📋", "type": "Exam", "title": "Midterm", "text": "My midterm work for the course (PDF & Word)."}], resources:[], reflection:"" }
 ];
 const BADGES = [
   {h:"h1", icon:"🚀", title:"Microsoft Innovative Educator Expert (MIEE)", meta:"Microsoft Elevate · 2025–2026", link:"https://www.instagram.com/digital_expertit/p/Dd8plNcB3Gt/"},
@@ -627,8 +630,8 @@ function rc(id){const i=COURSES.findIndex(c=>c.id===id);if(i<0)return false;cons
   <div class="cph" style="background:${c.grad}"><span class="em">${c.em}</span><b>${esc(c.code)} · MODULE ${String(i+1).padStart(2,'0')}</b><h1>${esc(c.title)}</h1><p>${esc(c.about)}</p>
    <div class="meta"><span>📅 ${esc(c.semester)}</span><span>🎓 M.Ed Instruction & Learning Technology</span><span>🏛️ Sultan Qaboos University</span></div></div>
   ${c.folder?`<a class="card fold" href="${esc(c.folder)}" target="_blank" rel="noopener"><span class="fi">📁</span><div><b>Course materials</b><small>Lectures, readings, assignments and resources shared in this course</small></div><span class="btn p" style="padding:12px 18px">Open folder ↗</span></a>`:''}
-  ${c.works.length?`<div class="cs"><h2>Key work I produced</h2><div class="wk">${c.works.map(w=>`<a class="card w" href="${esc(w.link)}" target="_blank" rel="noopener"><div class="th">${w.img?`<img src="${esc(w.img)}" alt="">`:w.icon}</div><div class="b"><span class="k">${esc(w.type)}</span><h3>${esc(w.title)}</h3><p>${esc(w.text)}</p></div></a>`).join('')}</div></div>`:''}
-  ${c.resources.length?`<div class="cs"><h2>Resources shared by instructors</h2><div class="rs">${c.resources.map(r=>`<a class="card r" href="${esc(r.link)}" target="_blank" rel="noopener"><div class="i">${r.icon}</div><div><b>${esc(r.title)}</b><small>${esc(r.by)}</small></div><span class="go">↗</span></a>`).join('')}</div></div>`:''}
+  ${c.works.length?`<div class="cs"><h2>Key work I produced</h2><div class="wk">${c.works.map(w=>`<a class="card w" href="${esc(w.link||c.folder)}" target="_blank" rel="noopener"><div class="th">${w.img?`<img src="${esc(w.img)}" alt="">`:w.icon}</div><div class="b"><span class="k">${esc(w.type)}</span><h3>${esc(w.title)}</h3><p>${esc(w.text)}</p><span class="ol">Open ↗</span></div></a>`).join('')}</div></div>`:''}
+  ${c.resources.length?`<div class="cs"><h2>Resources shared by my instructors</h2><div class="rs">${c.resources.map(r=>`<a class="card r" href="${esc(r.link||c.folder)}" target="_blank" rel="noopener"><div class="i">${r.icon}</div><div><b>${esc(r.title)}</b><small>${esc(r.by)}</small></div><span class="go">↗</span></a>`).join('')}</div></div>`:''}
   ${c.reflection?`<div class="cs"><div class="card rf">${esc(c.reflection)}</div></div>`:''}
   <div class="pg">${pv?`<a href="#/course/${pv.id}">← ${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#/course/${nx.id}">${esc(nx.title)} →</a>`:'<span></span>'}</div>`;return true}
 function route(){const m=location.hash.match(/^#\/course\/(.+)$/);
