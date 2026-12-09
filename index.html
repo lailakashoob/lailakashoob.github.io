@@ -44,6 +44,7 @@ nav{position:fixed;top:14px;left:0;right:0;z-index:70;display:flex;justify-conte
 .lg{font-family:Outfit;font-weight:800;font-size:1.15rem;margin-right:12px;display:flex;align-items:center;gap:8px}
 .lg b{width:30px;height:30px;border-radius:10px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:.85rem}
 .nv a.l{font-size:.88rem;font-weight:500;padding:9px 13px;border-radius:12px;color:var(--ink2);transition:.2s}
+.nv a.l.ext{color:var(--vi);font-weight:600}
 .nv a.l:hover{background:#f3efff;color:var(--vi)}
 .nv a.c{background:var(--ink);color:#fff;font-weight:600;font-size:.88rem;padding:9px 16px;border-radius:13px;transition:.2s}
 .nv a.c:hover{background:var(--vi)}
@@ -122,6 +123,8 @@ section{padding:110px 0}
 .tags span{font-size:.84rem;padding:8px 14px;border-radius:12px;background:#f5f2ff;color:var(--ink2);font-weight:500}
 .bar{height:10px;border-radius:99px;background:#f1edfd;overflow:hidden}
 .bar div{height:100%;width:0;border-radius:99px;background:var(--grad);transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.ab1{grid-template-columns:1fr}
+.lgc{padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:10px 50px}
 .lng{display:flex;justify-content:space-between;font-weight:600;margin:16px 0 8px}
 .lng small{color:var(--mut);font-weight:500}
 
@@ -324,6 +327,7 @@ body.cpm #home{display:none}body.cpm #cp{display:block}
   .hg,.ab{grid-template-columns:1fr}
   .stage{height:480px;max-width:520px;margin:auto;width:100%}
   .stats,.chips,.mods,.bn{grid-template-columns:1fr 1fr}
+  .lgc{grid-template-columns:1fr!important}
   .vids,.bdg{grid-template-columns:1fr 1fr}
   .act ul,.wk{grid-template-columns:1fr}
   .nv a.l{display:none}.bb{display:block}
@@ -464,6 +468,7 @@ a.lf:hover{transform:translateX(5px);border-color:var(--vi)}
   <a class="l" href="#studio">Videos</a>
   <a class="l" href="#works">Works</a>
   <a class="l" href="#badges">Badges</a>
+  <a class="l ext" href="https://s1147009.wixsite.com/lailaeportfolio" target="_blank" rel="noopener">B.Ed Portfolio ↗</a>
   <a class="c" href="#contact">Let's talk</a>
   <button class="bb" aria-label="Menu" onclick="nv.classList.toggle('open')">☰</button>
 </div></nav>
@@ -502,18 +507,11 @@ a.lf:hover{transform:translateX(5px);border-color:var(--vi)}
 
 <section id="about" class="wrap">
   <div class="hd rv"><div><span class="kick">About me</span><h2>An educator who speaks <span class="gt">fluent tech</span>.</h2></div></div>
-  <div class="ab">
+  <div class="ab ab1">
     <div class="card rv">
       <p>I'm a hardworking and enthusiastic graduate of <b>Instruction & Learning Technology</b> from Sultan Qaboos University, now continuing the same path in my <b>Master's degree</b>. I have a solid background in teaching and training, with proven planning, organizing and leadership skills.</p>
       <p style="margin-top:16px">For three years I taught IT in Oman's public schools, from early grades to grade 12. I'm proactive and keen to learn, and I love turning lessons into experiences students remember.</p>
       <div class="tags"><span>📍 Salalah, Dhofar</span><span>🎓 SQU College of Education</span><span>🏫 Ministry of Education</span><span>🤖 AI in education</span></div>
-    </div>
-    <div class="card rv" style="padding:36px">
-      <h3 style="font-size:1.3rem">Languages</h3>
-      <div class="lng">Arabic <small>Native</small></div><div class="bar"><div data-w="100"></div></div>
-      <div class="lng">English <small>IELTS band 6 · 2025</small></div><div class="bar"><div data-w="70"></div></div>
-      <h3 style="font-size:1.3rem;margin-top:26px">My approach</h3>
-      <p style="font-size:.98rem;margin-top:6px">ADDIE for structure, Bloom's Taxonomy for objectives, and multimedia and AI to bring it all to life.</p>
     </div>
   </div>
 </section>
@@ -523,6 +521,16 @@ a.lf:hover{transform:translateX(5px);border-color:var(--vi)}
   <div class="mods" id="mods"></div>
 </section>
 
+<section id="languages" class="wrap" style="padding-top:0">
+  <div class="hd rv"><div><span class="kick">Languages</span><h2>How I communicate.</h2></div></div>
+  <div class="card rv lgc">
+    <div><h3 style="font-size:1.3rem">Languages</h3>
+      <div class="lng">Arabic <small>Native</small></div><div class="bar"><div data-w="100"></div></div>
+      <div class="lng">English <small>IELTS band 6 · 2025</small></div><div class="bar"><div data-w="70"></div></div></div>
+    <div><h3 style="font-size:1.3rem">My approach</h3>
+      <p style="font-size:1rem;margin-top:12px;color:var(--ink2)">ADDIE for structure, Bloom's Taxonomy for objectives, and multimedia and AI to bring it all to life.</p></div>
+  </div>
+</section>
 <section id="path" class="wrap" style="padding-top:0">
   <div class="hd rv"><div><span class="kick">Learning path</span><h2>Every level I've <span class="gt2">unlocked</span>.</h2></div><p>From student-teacher to IT teacher to graduate researcher.</p></div>
   <div class="path" id="pathEl">
